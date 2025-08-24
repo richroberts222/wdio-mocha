@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@wdio/cli": "^8.31.1"
+  },
+  "name": "wdio",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {
+    "@wdio/local-runner": "^8.31.1",
+    "@wdio/mocha-framework": "^8.31.1",
+    "@wdio/spec-reporter": "^8.31.1",
+    "@wdio/sync":"7.27.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "wdio": "wdio run ./wdio.conf.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
